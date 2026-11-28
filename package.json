@@ -1,0 +1,16 @@
+{
+    "app_name": "Juego C6",
+    "main": "index.html",
+    "name": "drag_race_4",
+    "webkit": {},
+    "window": {
+        "frame": true,
+        "fullscreen": true,
+        "id": "Juego C6",
+        "resizable": true,
+        "show": true,
+        "show_in_taskbar": true,
+        "title": "Juego C6",
+        "visible": true
+    }
+}
